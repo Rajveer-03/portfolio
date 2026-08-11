@@ -111,7 +111,7 @@ export function Nav() {
             exit={{ opacity: 0 }}
             className="fixed inset-0 z-40 bg-background md:hidden"
           >
-            <ul className="flex h-full flex-col justify-end overflow-y-auto px-5 pt-20 pb-12 sm:px-8">
+            <ul className="flex h-full flex-col justify-start overflow-y-auto px-5 pt-[73px] pb-12 sm:px-8">
               {links.map((link, index) => (
                 <li key={link.href} className="border-t border-border">
                   <a
